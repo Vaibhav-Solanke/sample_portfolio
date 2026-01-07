@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, intitial-scale=1">
+    <title>3D portfolio</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+</head>
+<body>
+<div class="main_con">
+    <header>
+        <a href="#"><img id="logo" src="download.jpg" alt="zoro"></a>
+        <ul class="navigation">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a id="login_btn" href="#"><img src="account_circle_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png" alt="yo"></a></li>
+            <li><a href="#"><img src="login_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png" alt="yo"></a></li>
+        </ul>
+    </header>
+
+    <div class="sub_con">
+        <div class="main_logo">
+            <h2 id="title">Wellcome to page</h2>
+            <model-viewer id="bee_icon" src="./stylized_flying_bee_bird_rigged.glb" autoplay camera-controls  disable-zoom  shadow-intensity="1" touch-action="pan-y"></model-viewer>
+        </div>
+        
+        <div class="scroll_icon">
+            <img src="keyboard_double_arrow_down_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png" alt="">
+        </div>
+        <img src="pngwing.com.png" id="leaf1" alt="">
+
+    </div>
+
+    <!-- 2nd container -->
+<div class="secound_container">
+    
+    <h3 id="big_number1">01</h3>
+</div>
+     <!-- end container -->
+
+
+      <!-- 3rd container -->
+<div class="third_container">
+    <img src="green_leafed_trees_branches_in_blur_green_leaves_background_4k_hd_nature.jpg" id="png_con2" alt="">
+</div>
+     <!-- end container -->
+
+
+      <!-- 4th container -->
+<div class="for_container">
+    <h3 id="big_number3">03</h3>
+</div>
+     <!-- end container -->
+
+
+      <!-- 5th container -->
+<div class="five_container">
+    <h2 id="ready">ever seen this before</h2>
+</div>
+     <!-- end container -->
+
+
+      <!-- 6th container -->
+<div class="six_container">
+    <h2 id="end">thankyou</h2>
+</div>
+     <!-- end container -->
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="portfolio.js"></script>
+</body>
+</html>

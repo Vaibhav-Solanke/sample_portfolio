@@ -1,0 +1,148 @@
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+h1,h2,h3{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.main_con{
+    width: 100%;
+    height: 100vh;   
+}
+body{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    overflow-x: hidden;
+}
+#logo{
+    width: 50px;
+    height: auto;
+}
+.navigation img{
+    width: 30px;
+    height: auto;
+}
+header{
+    width: 100%;
+    padding: 10px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.navigation{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navigation li{
+    list-style: none;
+    margin-left: 20px;
+}
+.navigation li a{
+    text-decoration: none;
+    padding: 6px 15px;
+    color: black;
+    border-radius: 20px;
+    font-size: clamp(0.9rem, 6vw, 1rem);
+}
+.sub_con{
+    width: 100%;
+    height: 100vh;
+    background: burlywood;
+    
+}
+#title{
+    font-size: 6rem;
+    color: rgb(120 94 95 / 55%);
+    right: 2%;
+    top: 80px;
+    left: 30px;
+    position: absolute;
+}
+.scroll_icon img{
+width: 60px;
+height: 60px;
+position: absolute;
+bottom: -10px;
+right: 48%;
+}
+#leaf1{
+    width: 700px;
+    height: auto;
+    position: absolute;
+    top: 100px;
+    right: 0px;
+    pointer-events: none;
+    z-index: 100;
+}
+.secound_container{
+    width: 100%;
+    height: 100vh;
+    background: burlywood;
+    position: relative;
+}
+#big_number1{
+    font-size: 10rem;
+    color: rgb(139 120 120 / 71%);
+    position: absolute;
+    top: 120px;
+    left: 60px;
+}
+#png_con2{
+    width: 100%;
+    height: 100vh;
+}
+.for_container{
+    width: 100%;
+    height: 100%;
+    background-image: url('green-gradient-wallpaper-preview\ \(1\).jpg');
+    background-position: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+#big_number3{
+    font-size: 10rem;
+    color: rgb(72 149 75);
+    position: absolute;
+    /* top: 150px; */
+    right: 100px;
+}
+.five_container{
+    width: 100%;
+    height: 100vh;
+    
+}
+#ready{
+    text-align: center;
+    color: rgba(211, 150, 80, 0.919);
+    font-size: 6rem;
+}
+.six_container{
+    width: 100%;
+    height: 100vh;
+    background-image: url('brownimage.jpg');
+    background-position: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#end{
+    text-align: center;
+    font-size: 10rem;
+    color:#7a5c60a8;
+}
+#bee_icon{
+    width: 100%;
+    height: 550px;
+    position: absolute;
+    top: -200px;
+    left: 0px;
+    z-index: 200;
+}
